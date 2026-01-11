@@ -1,0 +1,10 @@
+# Cloudflare Pages configuration
+# This file helps configure Cloudflare Pages deployment
+
+[build]
+command = "npm run build"
+cwd = "."
+
+[build.environment_variables]
+NODE_VERSION = "20"
+
